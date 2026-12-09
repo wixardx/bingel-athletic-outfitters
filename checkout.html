@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | BINGEL ATHLETIC OUTFITTERS</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">BINGEL <span>ATHLETIC</span></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="cart.html">Cart</a>
+        </nav>
+    </header>
+
+    <main class="checkout-page">
+        <h1>CHECKOUT</h1>
+        <p>Complete your delivery information below.</p>
+
+        <form id="checkout-form">
+
+            <section class="checkout-section">
+                <h2>Customer Information</h2>
+
+                <label>Full Name</label>
+                <input type="text" id="customer-name" required>
+
+                <label>Email Address</label>
+                <input type="email" id="customer-email" required>
+
+                <label>Phone Number</label>
+                <input type="tel" id="customer-phone" required>
+            </section>
+
+            <section class="checkout-section">
+                <h2>Delivery Information</h2>
+
+                <label>Delivery Address</label>
+                <textarea id="delivery-address" required></textarea>
+
+                <label>City</label>
+                <input type="text" id="delivery-city" required>
+
+                <label>State</label>
+                <input type="text" id="delivery-state" required>
+            </section>
+
+            <section class="checkout-section">
+                <h2>Your Order</h2>
+                <div id="checkout-items"></div>
+
+                <h3>Total: ₦<span id="checkout-total">0</span></h3>
+            </section>
+
+            <button type="submit" class="checkout-button">
+                PLACE DEMO ORDER
+            </button>
+
+        </form>
+    </main>
+
+    <script src="assets/js/app.js"></script>
+</body>
+</html>

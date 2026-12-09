@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart | BINGEL ATHLETIC OUTFITTERS</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">BINGEL <span>ATHLETIC</span></div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+        </nav>
+    </header>
+
+    <main class="cart-page">
+        <h1>YOUR SHOPPING CART</h1>
+        <p>Review your selected products before checkout.</p>
+
+        <div id="cart-items"></div>
+
+        <button id="clear-cart">CLEAR CART</button>
+            <h3>Total: ₦<span id="cart-total">0</span></h3>
+            <a href="checkout.html" class="add-btn">PROCEED TO CHECKOUT</a>
+            <br><br>
+            <a href="shop.html">Continue Shopping</a>
+        </div>
+    </main>
+
+    <script src="assets/js/app.js"></script>
+</body>
+</html>

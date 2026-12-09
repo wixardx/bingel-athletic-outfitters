@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | BINGEL ATHLETIC OUTFITTERS</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">BINGEL <span>ATHLETIC</span></div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="wishlist.html">Wishlist</a>
+        <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+    </nav>
+</header>
+
+<main class="shop-page">
+
+    <section class="shop-heading">
+        <h1>EXPLORE OUR COLLECTION</h1>
+        <p>Premium sportswear. Built for performance.</p>
+    </section>
+
+    <section class="shop-tools">
+
+        <input
+            type="search"
+            id="product-search"
+            placeholder="Search products..."
+        >
+
+        <select id="category-filter">
+            <option value="all">All Categories</option>
+            <option value="sportswear">Sportswear</option>
+            <option value="training">Training Gear</option>
+            <option value="footwear">Footwear</option>
+        </select>
+
+        <select id="price-sort">
+            <option value="default">Sort by</option>
+            <option value="low">Price: Low to High</option>
+            <option value="high">Price: High to Low</option>
+        </select>
+
+    </section>
+
+    <section class="products" id="shop-products">
+
+        <div class="product-card" data-category="sportswear">
+            <img src="assets/images/tee.jpg"
+     alt="Performance Training Tee"
+     class="product-image">
+            <h3>Performance Training Tee</h3>
+            <p>₦10,000</p>
+            <button class="add-btn"
+                data-id="1"
+                data-name="Performance Training Tee"
+                data-price="18000">
+                ADD TO CART
+            </button>
+        </div>
+
+        <div class="product-card" data-category="training">
+            <img src="assets/images/tracksuit.jpg"
+     alt="Elite Training Tracksuit"
+     class="product-image">
+            <h3>Elite Training Tracksuit</h3>
+            <p>₦20,000</p>
+            <button class="add-btn"
+                data-id="2"
+                data-name="Elite Training Tracksuit"
+                data-price="45000">
+                ADD TO CART
+            </button>
+        </div>
+
+        <div class="product-card" data-category="sportswear">
+            <img src="assets/images/shorts.jpg"
+     alt="Active Sports Shorts"
+     class="product-image">
+            <h3>Active Sports Shorts</h3>
+            <p>₦5,000</p>
+            <button class="add-btn"
+                data-id="3"
+                data-name="Active Sports Shorts"
+                data-price="15000">
+                ADD TO CART
+            </button>
+        </div>
+
+        <div class="product-card" data-category="footwear">
+            <img src="assets/images/shoes.jpg"
+     alt="Velocity Running Shoes"
+     class="product-image">
+            <h3>Velocity Running Shoes</h3>
+            <p>₦15,000</p>
+            <button class="add-btn"
+                data-id="4"
+                data-name="Velocity Running Shoes"
+                data-price="55000">
+                ADD TO CART
+            </button>
+        </div>
+
+    </section>
+
+</main>
+
+<script src="assets/js/app.js"></script>
+</body>
+</html>
